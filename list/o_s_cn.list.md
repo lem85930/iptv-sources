@@ -1,4 +1,4 @@
-# List for **iptv.org stream China**(Rollback)
+# List for **iptv.org stream China**
 
 > M3U: [o_s_cn.m3u](/o_s_cn.m3u), TXT: [o_s_cn.txt](/txt/o_s_cn.txt)
 
@@ -354,4 +354,4 @@
 | 348 | CND Film Discovery Channel | IPv4 直链 | <http://38.75.136.137:98/gslb/dsdqpub/fxzl.m3u8?auth=testpub> |
 | 349 | CCTV-4 America (576p) | cdnbarinas.tvzamora.com | <https://cdnbarinas.tvzamora.com/cctv/index.m3u8> |
 
-Updated at **Sat Dec 05 2026 13:05:19 GMT+0000 (Coordinated Universal Time)**
+Updated at **Sat Dec 05 2026 21:47:58 GMT+0000 (Coordinated Universal Time)**
