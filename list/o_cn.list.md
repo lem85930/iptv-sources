@@ -166,4 +166,4 @@
 | 160 | Zhejiang Minsheng Leisure | 浙江广播电视集团 | <rtmp://splay-qukan.cztv.com/live/1792059771757250?auth_key=1886667772-951bbd2034684d73940470ed3eebc32a-0-adc4291abba5c186e3ead67a1683e790> |
 | 161 | Zhejiang Satellite TV (1080p) | IPv4 直链 | <http://39.134.115.163:8080/PLTV/88888910/224/3221225703/index.m3u8> |
 
-Updated at **Mon Dec 07 2026 03:08:00 GMT+0000 (Coordinated Universal Time)**
+Updated at **Mon Dec 07 2026 14:53:49 GMT+0000 (Coordinated Universal Time)**
