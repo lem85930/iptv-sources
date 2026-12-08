@@ -357,5 +357,7 @@
 | 351 | Xiamen Star TV China | ip1.xiaomidadi.cn:8004 | <http://ip1.xiaomidadi.cn:8004/pull/7PXtTuHrH6KsOblC/hls.m3u8> |
 | 352 | Fujian Children's Channel | ip1.xiaomidadi.cn:8004 | <http://ip1.xiaomidadi.cn:8004/pull/gxKimx73f16rgA4w/hls.m3u8> |
 | 353 | Fujian Straits TV | ip1.xiaomidadi.cn:8004 | <http://ip1.xiaomidadi.cn:8004/pull/Jz1noGIw0vdIts18/hls.m3u8> |
+| 354 | CETV-3 | IPv4 直链 | <http://38.75.136.137:98/gslb/dsdqpub/cetv3.m3u8?auth=testpub> |
+| 355 | Hunan Entertainment Channel | IPv4 直链 | <http://192.151.150.154/live/hnyl.m3u8> |
 
-Updated at **Mon Dec 07 2026 14:53:49 GMT+0000 (Coordinated Universal Time)**
+Updated at **Tue Dec 08 2026 04:52:45 GMT+0000 (Coordinated Universal Time)**
