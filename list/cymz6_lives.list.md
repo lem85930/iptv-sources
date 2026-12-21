@@ -124,4 +124,4 @@
 | 118 | 金鹰卡通 | IPv4 直链 | <http://101.66.195.81:9901/tsfile/live/1000_1.m3u8?key=txiptv&playlive=0&authid=0> |
 | 119 | 金鹰卡通 | IPv4 直链 | <http://101.66.195.235:9901/tsfile/live/1000_1.m3u8?key=txiptv&playlive=0&authid=0> |
 
-Updated at **Sun Dec 20 2026 23:12:09 GMT+0000 (Coordinated Universal Time)**
+Updated at **Mon Dec 21 2026 04:49:29 GMT+0000 (Coordinated Universal Time)**
